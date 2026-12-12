@@ -1,0 +1,923 @@
+{
+  "months": [
+    {
+      "name": "July",
+      "year": 2026,
+      "plannedIncome": null,
+      "plannedExpenses": null,
+      "income": [
+        {
+          "date": "2026-07-01",
+          "item": "Monthly income",
+          "category": "Salary",
+          "method": "Bank transfer",
+          "amount": 65000,
+          "note": "Synthetic demo entry",
+          "kind": "income"
+        }
+      ],
+      "expenses": [
+        {
+          "date": "2026-07-02",
+          "item": "Housing payment",
+          "category": "Housing",
+          "method": "Card",
+          "amount": 12300,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": true
+        },
+        {
+          "date": "2026-07-04",
+          "item": "Groceries payment",
+          "category": "Groceries",
+          "method": "Card",
+          "amount": 7200,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        },
+        {
+          "date": "2026-07-06",
+          "item": "Transport payment",
+          "category": "Transport",
+          "method": "Card",
+          "amount": 4000,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        },
+        {
+          "date": "2026-07-08",
+          "item": "Utilities payment",
+          "category": "Utilities",
+          "method": "Card",
+          "amount": 2700,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": true
+        },
+        {
+          "date": "2026-07-10",
+          "item": "Dining Out payment",
+          "category": "Dining Out",
+          "method": "Card",
+          "amount": 4200,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        },
+        {
+          "date": "2026-07-12",
+          "item": "Healthcare payment",
+          "category": "Healthcare",
+          "method": "Card",
+          "amount": 1700,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        },
+        {
+          "date": "2026-07-14",
+          "item": "Subscriptions payment",
+          "category": "Subscriptions",
+          "method": "Card",
+          "amount": 1200,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": true
+        },
+        {
+          "date": "2026-07-16",
+          "item": "Personal Care payment",
+          "category": "Personal Care",
+          "method": "Card",
+          "amount": 1900,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        },
+        {
+          "date": "2026-07-18",
+          "item": "Entertainment payment",
+          "category": "Entertainment",
+          "method": "Card",
+          "amount": 2300,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        },
+        {
+          "date": "2026-07-20",
+          "item": "Miscellaneous payment",
+          "category": "Miscellaneous",
+          "method": "Card",
+          "amount": 2700,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        }
+      ],
+      "recurring": [],
+      "prepaid": [],
+      "savings": [
+        {
+          "date": "2026-07-28",
+          "item": "Monthly investment",
+          "category": "SIP / Investment",
+          "method": "Bank transfer",
+          "amount": 10000,
+          "note": "Synthetic demo entry",
+          "kind": "savings"
+        }
+      ],
+      "totals": {
+        "income": 65000,
+        "expenses": 40200,
+        "savings": 10000,
+        "remaining": 14800
+      }
+    },
+    {
+      "name": "August",
+      "year": 2026,
+      "plannedIncome": null,
+      "plannedExpenses": null,
+      "income": [
+        {
+          "date": "2026-08-01",
+          "item": "Monthly income",
+          "category": "Salary",
+          "method": "Bank transfer",
+          "amount": 65000,
+          "note": "Synthetic demo entry",
+          "kind": "income"
+        }
+      ],
+      "expenses": [
+        {
+          "date": "2026-08-02",
+          "item": "Housing payment",
+          "category": "Housing",
+          "method": "Card",
+          "amount": 13300,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": true
+        },
+        {
+          "date": "2026-08-04",
+          "item": "Groceries payment",
+          "category": "Groceries",
+          "method": "Card",
+          "amount": 7800,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        },
+        {
+          "date": "2026-08-06",
+          "item": "Transport payment",
+          "category": "Transport",
+          "method": "Card",
+          "amount": 4300,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        },
+        {
+          "date": "2026-08-08",
+          "item": "Utilities payment",
+          "category": "Utilities",
+          "method": "Card",
+          "amount": 2900,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": true
+        },
+        {
+          "date": "2026-08-10",
+          "item": "Dining Out payment",
+          "category": "Dining Out",
+          "method": "Card",
+          "amount": 4500,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        },
+        {
+          "date": "2026-08-12",
+          "item": "Healthcare payment",
+          "category": "Healthcare",
+          "method": "Card",
+          "amount": 1900,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        },
+        {
+          "date": "2026-08-14",
+          "item": "Subscriptions payment",
+          "category": "Subscriptions",
+          "method": "Card",
+          "amount": 1300,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": true
+        },
+        {
+          "date": "2026-08-16",
+          "item": "Personal Care payment",
+          "category": "Personal Care",
+          "method": "Card",
+          "amount": 2000,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        },
+        {
+          "date": "2026-08-18",
+          "item": "Entertainment payment",
+          "category": "Entertainment",
+          "method": "Card",
+          "amount": 2500,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        },
+        {
+          "date": "2026-08-20",
+          "item": "Miscellaneous payment",
+          "category": "Miscellaneous",
+          "method": "Card",
+          "amount": 2900,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        }
+      ],
+      "recurring": [],
+      "prepaid": [],
+      "savings": [
+        {
+          "date": "2026-08-28",
+          "item": "Monthly investment",
+          "category": "SIP / Investment",
+          "method": "Bank transfer",
+          "amount": 10000,
+          "note": "Synthetic demo entry",
+          "kind": "savings"
+        }
+      ],
+      "totals": {
+        "income": 65000,
+        "expenses": 43400,
+        "savings": 10000,
+        "remaining": 11600
+      }
+    },
+    {
+      "name": "September",
+      "year": 2026,
+      "plannedIncome": null,
+      "plannedExpenses": null,
+      "income": [
+        {
+          "date": "2026-09-01",
+          "item": "Monthly income",
+          "category": "Salary",
+          "method": "Bank transfer",
+          "amount": 65000,
+          "note": "Synthetic demo entry",
+          "kind": "income"
+        },
+        {
+          "date": "2026-09-15",
+          "item": "Project bonus",
+          "category": "Other income",
+          "method": "Bank transfer",
+          "amount": 5000,
+          "note": "Synthetic demo entry",
+          "kind": "income"
+        }
+      ],
+      "expenses": [
+        {
+          "date": "2026-09-02",
+          "item": "Housing payment",
+          "category": "Housing",
+          "method": "Card",
+          "amount": 14400,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": true
+        },
+        {
+          "date": "2026-09-04",
+          "item": "Groceries payment",
+          "category": "Groceries",
+          "method": "Card",
+          "amount": 8400,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        },
+        {
+          "date": "2026-09-06",
+          "item": "Transport payment",
+          "category": "Transport",
+          "method": "Card",
+          "amount": 4600,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        },
+        {
+          "date": "2026-09-08",
+          "item": "Utilities payment",
+          "category": "Utilities",
+          "method": "Card",
+          "amount": 3200,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": true
+        },
+        {
+          "date": "2026-09-10",
+          "item": "Dining Out payment",
+          "category": "Dining Out",
+          "method": "Card",
+          "amount": 4900,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        },
+        {
+          "date": "2026-09-12",
+          "item": "Healthcare payment",
+          "category": "Healthcare",
+          "method": "Card",
+          "amount": 2000,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        },
+        {
+          "date": "2026-09-14",
+          "item": "Subscriptions payment",
+          "category": "Subscriptions",
+          "method": "Card",
+          "amount": 1400,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": true
+        },
+        {
+          "date": "2026-09-16",
+          "item": "Personal Care payment",
+          "category": "Personal Care",
+          "method": "Card",
+          "amount": 2100,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        },
+        {
+          "date": "2026-09-18",
+          "item": "Entertainment payment",
+          "category": "Entertainment",
+          "method": "Card",
+          "amount": 1800,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        },
+        {
+          "date": "2026-09-20",
+          "item": "Miscellaneous payment",
+          "category": "Miscellaneous",
+          "method": "Card",
+          "amount": 2200,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        }
+      ],
+      "recurring": [],
+      "prepaid": [],
+      "savings": [
+        {
+          "date": "2026-09-28",
+          "item": "Monthly investment",
+          "category": "SIP / Investment",
+          "method": "Bank transfer",
+          "amount": 10000,
+          "note": "Synthetic demo entry",
+          "kind": "savings"
+        }
+      ],
+      "totals": {
+        "income": 70000,
+        "expenses": 45000,
+        "savings": 10000,
+        "remaining": 15000
+      }
+    },
+    {
+      "name": "October",
+      "year": 2026,
+      "plannedIncome": null,
+      "plannedExpenses": null,
+      "income": [
+        {
+          "date": "2026-10-01",
+          "item": "Monthly income",
+          "category": "Salary",
+          "method": "Bank transfer",
+          "amount": 65000,
+          "note": "Synthetic demo entry",
+          "kind": "income"
+        }
+      ],
+      "expenses": [
+        {
+          "date": "2026-10-02",
+          "item": "Housing payment",
+          "category": "Housing",
+          "method": "Card",
+          "amount": 15400,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": true
+        },
+        {
+          "date": "2026-10-04",
+          "item": "Groceries payment",
+          "category": "Groceries",
+          "method": "Card",
+          "amount": 9000,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        },
+        {
+          "date": "2026-10-06",
+          "item": "Transport payment",
+          "category": "Transport",
+          "method": "Card",
+          "amount": 4900,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        },
+        {
+          "date": "2026-10-08",
+          "item": "Utilities payment",
+          "category": "Utilities",
+          "method": "Card",
+          "amount": 3400,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": true
+        },
+        {
+          "date": "2026-10-10",
+          "item": "Dining Out payment",
+          "category": "Dining Out",
+          "method": "Card",
+          "amount": 5200,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        },
+        {
+          "date": "2026-10-12",
+          "item": "Healthcare payment",
+          "category": "Healthcare",
+          "method": "Card",
+          "amount": 2100,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        },
+        {
+          "date": "2026-10-14",
+          "item": "Subscriptions payment",
+          "category": "Subscriptions",
+          "method": "Card",
+          "amount": 1000,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": true
+        },
+        {
+          "date": "2026-10-16",
+          "item": "Personal Care payment",
+          "category": "Personal Care",
+          "method": "Card",
+          "amount": 1600,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        },
+        {
+          "date": "2026-10-18",
+          "item": "Entertainment payment",
+          "category": "Entertainment",
+          "method": "Card",
+          "amount": 2000,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        },
+        {
+          "date": "2026-10-20",
+          "item": "Miscellaneous payment",
+          "category": "Miscellaneous",
+          "method": "Card",
+          "amount": 2300,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        }
+      ],
+      "recurring": [],
+      "prepaid": [],
+      "savings": [
+        {
+          "date": "2026-10-28",
+          "item": "Monthly investment",
+          "category": "SIP / Investment",
+          "method": "Bank transfer",
+          "amount": 10000,
+          "note": "Synthetic demo entry",
+          "kind": "savings"
+        }
+      ],
+      "totals": {
+        "income": 65000,
+        "expenses": 46900,
+        "savings": 10000,
+        "remaining": 8100
+      }
+    },
+    {
+      "name": "November",
+      "year": 2026,
+      "plannedIncome": null,
+      "plannedExpenses": null,
+      "income": [
+        {
+          "date": "2026-11-01",
+          "item": "Monthly income",
+          "category": "Salary",
+          "method": "Bank transfer",
+          "amount": 65000,
+          "note": "Synthetic demo entry",
+          "kind": "income"
+        }
+      ],
+      "expenses": [
+        {
+          "date": "2026-11-02",
+          "item": "Housing payment",
+          "category": "Housing",
+          "method": "Card",
+          "amount": 16500,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": true
+        },
+        {
+          "date": "2026-11-04",
+          "item": "Groceries payment",
+          "category": "Groceries",
+          "method": "Card",
+          "amount": 9600,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        },
+        {
+          "date": "2026-11-06",
+          "item": "Transport payment",
+          "category": "Transport",
+          "method": "Card",
+          "amount": 5200,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        },
+        {
+          "date": "2026-11-08",
+          "item": "Utilities payment",
+          "category": "Utilities",
+          "method": "Card",
+          "amount": 2500,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": true
+        },
+        {
+          "date": "2026-11-10",
+          "item": "Dining Out payment",
+          "category": "Dining Out",
+          "method": "Card",
+          "amount": 3800,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        },
+        {
+          "date": "2026-11-12",
+          "item": "Healthcare payment",
+          "category": "Healthcare",
+          "method": "Card",
+          "amount": 1600,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        },
+        {
+          "date": "2026-11-14",
+          "item": "Subscriptions payment",
+          "category": "Subscriptions",
+          "method": "Card",
+          "amount": 1100,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": true
+        },
+        {
+          "date": "2026-11-16",
+          "item": "Personal Care payment",
+          "category": "Personal Care",
+          "method": "Card",
+          "amount": 1700,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        },
+        {
+          "date": "2026-11-18",
+          "item": "Entertainment payment",
+          "category": "Entertainment",
+          "method": "Card",
+          "amount": 2100,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        },
+        {
+          "date": "2026-11-20",
+          "item": "Miscellaneous payment",
+          "category": "Miscellaneous",
+          "method": "Card",
+          "amount": 2500,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        }
+      ],
+      "recurring": [],
+      "prepaid": [],
+      "savings": [
+        {
+          "date": "2026-11-28",
+          "item": "Monthly investment",
+          "category": "SIP / Investment",
+          "method": "Bank transfer",
+          "amount": 10000,
+          "note": "Synthetic demo entry",
+          "kind": "savings"
+        }
+      ],
+      "totals": {
+        "income": 65000,
+        "expenses": 46600,
+        "savings": 10000,
+        "remaining": 8400
+      }
+    },
+    {
+      "name": "December",
+      "year": 2026,
+      "plannedIncome": null,
+      "plannedExpenses": null,
+      "income": [
+        {
+          "date": "2026-12-01",
+          "item": "Monthly income",
+          "category": "Salary",
+          "method": "Bank transfer",
+          "amount": 65000,
+          "note": "Synthetic demo entry",
+          "kind": "income"
+        },
+        {
+          "date": "2026-12-15",
+          "item": "Project bonus",
+          "category": "Other income",
+          "method": "Bank transfer",
+          "amount": 5000,
+          "note": "Synthetic demo entry",
+          "kind": "income"
+        }
+      ],
+      "expenses": [
+        {
+          "date": "2026-12-02",
+          "item": "Housing payment",
+          "category": "Housing",
+          "method": "Card",
+          "amount": 17600,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": true
+        },
+        {
+          "date": "2026-12-04",
+          "item": "Groceries payment",
+          "category": "Groceries",
+          "method": "Card",
+          "amount": 7100,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        },
+        {
+          "date": "2026-12-06",
+          "item": "Transport payment",
+          "category": "Transport",
+          "method": "Card",
+          "amount": 3900,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        },
+        {
+          "date": "2026-12-08",
+          "item": "Utilities payment",
+          "category": "Utilities",
+          "method": "Card",
+          "amount": 2700,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": true
+        },
+        {
+          "date": "2026-12-10",
+          "item": "Dining Out payment",
+          "category": "Dining Out",
+          "method": "Card",
+          "amount": 4100,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        },
+        {
+          "date": "2026-12-12",
+          "item": "Healthcare payment",
+          "category": "Healthcare",
+          "method": "Card",
+          "amount": 1700,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        },
+        {
+          "date": "2026-12-14",
+          "item": "Subscriptions payment",
+          "category": "Subscriptions",
+          "method": "Card",
+          "amount": 1200,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": true
+        },
+        {
+          "date": "2026-12-16",
+          "item": "Personal Care payment",
+          "category": "Personal Care",
+          "method": "Card",
+          "amount": 1800,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        },
+        {
+          "date": "2026-12-18",
+          "item": "Entertainment payment",
+          "category": "Entertainment",
+          "method": "Card",
+          "amount": 2300,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        },
+        {
+          "date": "2026-12-20",
+          "item": "Miscellaneous payment",
+          "category": "Miscellaneous",
+          "method": "Card",
+          "amount": 2700,
+          "note": "Synthetic demo entry",
+          "kind": "expense",
+          "recurring": false
+        }
+      ],
+      "recurring": [],
+      "prepaid": [],
+      "savings": [
+        {
+          "date": "2026-12-28",
+          "item": "Monthly investment",
+          "category": "SIP / Investment",
+          "method": "Bank transfer",
+          "amount": 10000,
+          "note": "Synthetic demo entry",
+          "kind": "savings"
+        }
+      ],
+      "totals": {
+        "income": 70000,
+        "expenses": 45100,
+        "savings": 10000,
+        "remaining": 14900
+      }
+    }
+  ],
+  "assumptions": {
+    "familyAllowance": 65000,
+    "stipend": 0,
+    "sip": 10000,
+    "planStart": "July",
+    "incomeBudgets": [
+      {
+        "category": "Primary income",
+        "amount": 65000
+      },
+      {
+        "category": "Supplemental income",
+        "amount": 0
+      }
+    ],
+    "expenseBudgets": [
+      {
+        "category": "Housing",
+        "amount": 15000
+      },
+      {
+        "category": "Groceries",
+        "amount": 8500
+      },
+      {
+        "category": "Transport",
+        "amount": 4500
+      },
+      {
+        "category": "Utilities",
+        "amount": 3000
+      },
+      {
+        "category": "Dining Out",
+        "amount": 4500
+      },
+      {
+        "category": "Healthcare",
+        "amount": 1800
+      },
+      {
+        "category": "Subscriptions",
+        "amount": 1200
+      },
+      {
+        "category": "Personal Care",
+        "amount": 1800
+      },
+      {
+        "category": "Entertainment",
+        "amount": 2200
+      },
+      {
+        "category": "Miscellaneous",
+        "amount": 2500
+      }
+    ]
+  },
+  "prepaid": [
+    {
+      "item": "Annual software plan",
+      "purchaseMonth": "July",
+      "purchaseDate": "2026-07-10",
+      "paid": 2400,
+      "duration": 12,
+      "monthly": 200,
+      "contribution": 0,
+      "net": 2400,
+      "startMonth": "July",
+      "note": "Synthetic demo item",
+      "includedInActual": true
+    }
+  ]
+}
